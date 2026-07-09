@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "gEe90ArSEmrOlt0eXSe6u"
+uri = "file://artifacts/bridge-app/public/hero-bg.png"
+type = "image"
+title = "Warm community center hero background"
+
+[[generated]]
+id = "_yYFMndnPFVnil7DG4iUN"
+uri = "file://artifacts/bridge-app/public/veterans.png"
+type = "image"
+title = "Military veteran portrait"
+
+[[generated]]
+id = "E4QW2fmX2McwxBxyj2-l3"
+uri = "file://artifacts/bridge-app/public/recovery.png"
+type = "image"
+title = "Person in recovery portrait"
+
+[[generated]]
+id = "4_GDpVElL2pTw13I6vI3v"
+uri = "file://artifacts/bridge-app/public/reentry.png"
+type = "image"
+title = "Formerly incarcerated individual portrait"
+
+[[generated]]
+id = "rlFhquBZqomqc8EwIChet"
+uri = "file://artifacts/bridge-app/public/youth.png"
+type = "image"
+title = "Inner-city youth portrait"

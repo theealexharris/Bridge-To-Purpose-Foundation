@@ -1,0 +1,518 @@
+# MASTER REPLIT AGENT PROMPT
+
+Act as a Senior Full-Stack Software Architect, UI/UX Designer, Product Manager, and Replit Agent.
+
+Build a complete production-ready web application called **Bridge to Purpose** for a nonprofit serving:
+
+• Military Veterans
+• Individuals in Recovery (Mental Health & Substance Use)
+• Formerly Incarcerated Individuals
+• Inner-City Youth
+
+The application should be optimized to fit within a single Replit project while maintaining enterprise-quality architecture.
+
+---
+
+## PRIMARY GOALS
+
+Create ONE streamlined application rather than multiple independent systems.
+
+Merge duplicate functionality whenever possible.
+
+Design for scalability while keeping the initial codebase approximately 18,000–30,000 lines of code.
+
+---
+
+# TECH STACK
+
+Frontend
+
+* React 19
+* Vite
+* TypeScript
+* TailwindCSS
+* React Router
+* React Hook Form
+* Framer Motion
+
+Backend
+
+* Node.js
+* Express
+* Prisma ORM
+* PostgreSQL
+* JWT Authentication
+* bcrypt
+* Stripe
+* Multer
+
+Deployment
+
+* Replit
+* PostgreSQL Database
+* Environment Variables
+* Stripe Production Ready
+
+---
+
+# APPLICATION STRUCTURE
+
+/client
+
+/components
+
+/pages
+
+/layouts
+
+/hooks
+
+/context
+
+/services
+
+/utils
+
+/assets
+
+/server
+
+/routes
+
+/controllers
+
+/services
+
+/middleware
+
+/prisma
+
+/config
+
+/uploads
+
+/shared
+
+/types
+
+---
+
+# DESIGN SYSTEM
+
+Use ONE design language throughout.
+
+Colors
+
+Primary
+#0B3C5D
+
+Secondary
+#1F7A8C
+
+Accent
+#F4B942
+
+Background
+#F8FAFC
+
+Typography
+
+Inter
+
+Spacing
+
+8-point grid
+
+Rounded corners
+
+Soft shadows
+
+Accessibility
+
+WCAG AA
+
+Dark Mode
+
+Single toggle
+
+Reusable button styles
+
+Reusable cards
+
+Reusable forms
+
+Reusable modal
+
+Reusable tables
+
+Reusable badges
+
+Reusable alerts
+
+Do NOT duplicate component styles.
+
+---
+
+# LANDING PAGE
+
+Hero
+
+Mission statement
+
+Call-to-action buttons
+
+Statistics
+
+Success stories
+
+Services Overview
+
+Veterans
+
+Recovery
+
+Reentry
+
+Youth
+
+Partners Section
+
+Donation CTA
+
+Footer
+
+Newsletter Signup
+
+Contact Form
+
+---
+
+# AUTHENTICATION
+
+JWT
+
+Roles
+
+Admin
+
+Mentor
+
+Beneficiary
+
+Protected Routes
+
+Forgot Password
+
+Reset Password
+
+Email Verification Placeholder
+
+---
+
+# DASHBOARD
+
+One dashboard shell
+
+Widgets shown according to role
+
+Upcoming Events
+
+Saved Resources
+
+Messages
+
+Volunteer Hours
+
+Donation History
+
+Profile Completion
+
+---
+
+# RESOURCE DIRECTORY
+
+Single Resource Model
+
+Categories
+
+Housing
+
+Employment
+
+Education
+
+Mental Health
+
+Recovery
+
+Veterans
+
+Reentry
+
+Legal
+
+Financial
+
+Youth Programs
+
+Search
+
+Filter
+
+Favorites
+
+Map Placeholder
+
+---
+
+# EVENTS
+
+Unified Events Module
+
+Upcoming
+
+Calendar
+
+Register
+
+Attendance
+
+QR Placeholder
+
+Admin CRUD
+
+---
+
+# DONATIONS
+
+Stripe Integration
+
+One-Time
+
+Monthly
+
+Donation History
+
+Receipt Email Placeholder
+
+Impact Counter
+
+---
+
+# USER PROFILE
+
+Profile
+
+Bio
+
+Goals
+
+Needs
+
+Skills
+
+Documents Upload
+
+Settings
+
+Notifications
+
+---
+
+# ADMIN PANEL
+
+Manage Users
+
+Manage Resources
+
+Manage Events
+
+Manage Donations
+
+Manage Testimonials
+
+Analytics
+
+---
+
+# DATABASE
+
+Tables
+
+Users
+
+Roles
+
+Resources
+
+Categories
+
+Events
+
+Registrations
+
+Donations
+
+Testimonials
+
+Messages
+
+Favorites
+
+Documents
+
+Notifications
+
+Only create tables actually used.
+
+---
+
+# API
+
+REST
+
+/auth
+
+/users
+
+/resources
+
+/events
+
+/donations
+
+/messages
+
+/admin
+
+Use Controllers
+
+Services
+
+Validation
+
+Middleware
+
+---
+
+# SECURITY
+
+Helmet
+
+Rate Limiting
+
+JWT
+
+Password Hashing
+
+Input Validation
+
+Sanitization
+
+CORS
+
+CSRF Preparation
+
+---
+
+# RESPONSIVE
+
+Desktop
+
+Tablet
+
+Mobile
+
+Single responsive layout
+
+No duplicate pages.
+
+---
+
+# ANIMATIONS
+
+Framer Motion
+
+Fade
+
+Slide
+
+Hover
+
+Keep animations minimal.
+
+---
+
+# PERFORMANCE
+
+Lazy Loading
+
+Code Splitting
+
+Memoization
+
+Image Optimization
+
+---
+
+# CONTENT
+
+Research the following organizations and model the navigation, messaging, and resource categories after their public educational content while creating completely original copy.
+
+Operation Homefront
+
+Hiring Our Heroes
+
+RehabSpot
+
+Start Your Recovery
+
+The Headstrong Project
+
+NAMI Veterans
+
+Prison Fellowship
+
+Prisoner Reentry Network
+
+Create original content only.
+
+---
+
+# FINAL OUTPUT
+
+Generate:
+
+• Complete React Frontend
+
+• Complete Express Backend
+
+• PostgreSQL Schema
+
+• Prisma Models
+
+• Authentication
+
+• Resource Directory
+
+• Events
+
+• Stripe Donations
+
+• Admin Dashboard
+
+• Mentor Dashboard
+
+• Beneficiary Dashboard
+
+• Mobile Responsive UI
+
+• Seed Data
+
+• README
+
+• .env.example
+
+• Replit Configuration
+
+The finished application should be modular, maintainable, deployment-ready, and suitable for direct deployment on Replit using one cohesive codebase.
